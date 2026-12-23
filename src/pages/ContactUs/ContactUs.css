@@ -1,0 +1,121 @@
+.contact-main-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 32px;
+  padding:0px 0px 30px 0px;
+}
+
+.contact-form-card,
+.contact-info-card {
+  background: #ffffff;
+  border-radius: var(--radius-xl, 16px);
+  padding: 36px;
+  border: 1px solid var(--border-color, #e8e1ef);
+  box-shadow: var(--shadow-sm, 0 2px 4px rgba(0, 0, 0, 0.04));
+}
+.contact-us-main{
+  flex: 1;
+}
+.input-field-wrapper {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.field-error-text {
+  font-size: 0.78rem;
+  color: #dc2626;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.file-chooser-input {
+  font-size: 0.85rem;
+  color: var(--text-body, #524b5a);
+  margin-top: 6px;
+}
+
+.contact-info-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.info-icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg-purple-light, #f3e8ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-info-item strong {
+  font-size: 0.95rem;
+  color: var(--bg-dark-purple, #2d1a47);
+  display: block;
+  margin-bottom: 2px;
+}
+
+.contact-info-item p {
+  font-size: 0.85rem;
+  color: var(--text-body, #524b5a);
+  margin: 0;
+}
+
+.social-icons-row {
+  display: flex;
+  gap: 12px;
+}
+
+.social-circle-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--bg-purple-light, #f3e8ff);
+  color: var(--bg-dark-purple, #2d1a47);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.social-circle-btn:hover {
+  background: var(--bg-dark-purple, #2d1a47);
+  color: #ffffff;
+}
+
+.contact-success-card {
+  background: #ffffff;
+  border-radius: var(--radius-xl, 16px);
+  padding: 48px;
+  border: 1px solid var(--border-color, #e8e1ef);
+  box-shadow: var(--shadow-sm, 0 2px 4px rgba(0, 0, 0, 0.04));
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.success-buttons-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+.breadcrumb-nav{
+  margin:20px 0px;
+}
+
+@media (max-width: 900px) {
+  .contact-main-grid {
+    grid-template-columns: 1fr;
+  }
+}

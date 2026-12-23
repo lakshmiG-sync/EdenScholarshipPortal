@@ -1,0 +1,43 @@
+.otp-container {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.otp-digit-box {
+  width: 52px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-purple);
+  background-color: var(--bg-purple-light);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  text-align: center;
+  outline: none;
+  transition: var(--transition);
+}
+
+.otp-digit-box:focus {
+  border-color: var(--primary-purple);
+  background-color: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(124, 108, 142, 0.2);
+  transform: scale(1.05);
+}
+
+.otp-digit-box.filled {
+  border-color: var(--primary-purple);
+  background-color: #FFFFFF;
+}
+
+@media (max-width: 480px) {
+  .otp-container {
+    gap: 8px;
+  }
+  .otp-digit-box {
+    width: 42px;
+    height: 46px;
+    font-size: 1.1rem;
+  }
+}

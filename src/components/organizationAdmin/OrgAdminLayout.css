@@ -1,0 +1,81 @@
+.org-layout-wrapper {
+  min-height: 100vh;
+  background-color: #f8fafc;
+  display: flex;
+}
+
+.org-main-content {
+  flex: 1;
+  margin-left: 260px;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.org-main-content.expanded {
+  margin-left: 72px;
+}
+
+.org-top-navbar {
+  height: 64px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.org-portal-badge {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #564468;
+  background: #f1ecf7;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid #e2d9ec;
+}
+
+.org-user-pill {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 4px 12px 4px 6px;
+  border-radius: 24px;
+}
+
+.user-avatar-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #564468;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-info-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-email-text {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.user-role-badge {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.org-page-body {
+  padding: 28px;
+  flex: 1;
+}

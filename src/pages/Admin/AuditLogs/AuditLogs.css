@@ -1,0 +1,14 @@
+.audit-logs-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ip-code {
+  font-family: monospace;
+  font-size: 0.85rem;
+  background: var(--bg-main);
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: var(--bg-dark-purple);
+}

@@ -1,0 +1,111 @@
+.admin-dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.admin-dashboard-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-welcome-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--bg-dark-purple);
+  line-height: 1.1;
+}
+
+.admin-welcome-subtitle {
+  font-size: 0.95rem;
+  color: var(--text-body);
+  margin-top: 4px;
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.admin-stat-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stat-icon-bg {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background: var(--bg-purple-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-middle-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 24px;
+}
+
+.admin-donut {
+  background: conic-gradient(#F59E0B 0% 43.4%, #6366F1 43.4% 73%, #10B981 73% 93.6%, #EF4444 93.6% 100%);
+}
+
+.color-dot.ver-dot { background: #6366F1; }
+
+.admin-bottom-3grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+
+.top-sch-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.top-sch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-main);
+  border: 1px solid var(--border-color);
+}
+
+.top-sch-name {
+  font-size: 0.88rem;
+  color: var(--bg-dark-purple);
+}
+
+.top-sch-count {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--primary-purple);
+}
+
+.disburse-total-num {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--bg-dark-purple);
+  display: block;
+  margin: 4px 0;
+}
+
+@media (max-width: 1024px) {
+  .admin-stats-grid, .admin-middle-grid, .admin-bottom-3grid {
+    grid-template-columns: 1fr;
+  }
+}

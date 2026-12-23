@@ -1,0 +1,177 @@
+/* Premium EDEN AcceptInvitation Page Styling */
+
+.accept-invitation-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FAF8FF 0%, #F1F5F9 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.accept-card {
+  background: #FFFFFF;
+  border-radius: 18px;
+  box-shadow: 0 20px 30px -10px rgba(15, 23, 42, 0.1), 0 10px 15px -5px rgba(107, 70, 193, 0.05);
+  border: 1px solid #E2E8F0;
+  width: 100%;
+  max-width: 520px;
+  padding: 36px 32px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.accept-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.brand-logo-badge {
+  width: 60px;
+  height: 60px;
+  background: #F3E8FF;
+  border: 1px solid #E9D5FF;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px auto;
+  box-shadow: 0 4px 12px rgba(107, 70, 193, 0.12);
+}
+
+.accept-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin: 0 0 6px 0;
+  line-height: 1.25;
+}
+
+.accept-subtitle {
+  font-size: 0.86rem;
+  color: #64748B;
+  margin: 0;
+}
+
+/* Invited Recipient Meta Card */
+.invited-details-card {
+  background-color: #F8F5FC;
+  border: 1px solid #E9D5FF;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.invited-detail-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed #E2E8F0;
+}
+
+.invited-detail-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.invited-detail-label {
+  color: #64748B;
+  font-weight: 500;
+}
+
+.invited-detail-value {
+  color: #0F172A;
+  font-weight: 700;
+}
+
+.accept-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.btn-accept-submit {
+  background: linear-gradient(135deg, #6B46C1 0%, #553C9A 100%);
+  color: #FFFFFF;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 4px 14px rgba(107, 70, 193, 0.3);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.btn-accept-submit:hover:not(:disabled) {
+  background: linear-gradient(135deg, #553C9A 0%, #443078 100%);
+  box-shadow: 0 6px 18px rgba(107, 70, 193, 0.4);
+  transform: translateY(-1px);
+}
+
+.btn-accept-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.success-icon-wrapper {
+  width: 64px;
+  height: 64px;
+  background-color: #ECFDF5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px auto;
+}
+
+.error-icon-wrapper {
+  width: 64px;
+  height: 64px;
+  background-color: #FEF2F2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px auto;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.role-badge.super-admin, .role-badge.admin {
+  background-color: #F3E8FF;
+  color: #6B46C1;
+  border: 1px solid #D8B4FE;
+}
+
+.role-badge.organization-admin {
+  background-color: #EFF6FF;
+  color: #1D4ED8;
+  border: 1px solid #BFDBFE;
+}
+
+.role-badge.student-admin {
+  background-color: #FEF3C7;
+  color: #B45309;
+  border: 1px solid #FDE68A;
+}

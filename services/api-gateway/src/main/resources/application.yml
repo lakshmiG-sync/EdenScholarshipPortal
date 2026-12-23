@@ -1,0 +1,55 @@
+server:
+  port: ${PORT:8090}
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Origin Access-Control-Allow-Credentials, RETAIN_FIRST
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedOrigins: "*"
+            allowedMethods:
+              - GET
+              - POST
+              - PUT
+              - PATCH
+              - DELETE
+              - OPTIONS
+            allowedHeaders: "*"
+      routes:
+        - id: auth-service
+          uri: https://eden-auth-service.onrender.com
+          predicates:
+            - Path=/api/auth/**,/api/admin/invitations/**,/api/admin/settings/**,/api/admin/profile/**,/api/admin/manage-admins/**
+        - id: student-service
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/students/**, /api/student/**, /api/trusted-boards, /api/trusted-boards/**, /api/admin/students/**, /api/admin/student-governance/**
+
+        - id: verification-service
+          uri: http://localhost:8083
+          predicates:
+            # Verifier portal moved here in the organization migration: verification-service owns
+            # VerificationCase, VerificationAudit and StudentDocument.
+            - Path=/api/verifier/**, /api/verification/**, /api/ai/**, /api/student-documents/**, /api/admin/verification-cases/**, /api/admin/verifications/**, /api/admin/audit/**, /api/admin/audit-logs
+
+        - id: application-service
+          uri: http://localhost:8085
+          predicates:
+            - Path=/api/applications/**, /api/admin/applications/**, /api/admin/governance/applications/**
+
+        - id: notification-service
+          uri: http://localhost:8086
+          predicates:
+            - Path=/api/notifications/**, /api/admin/notifications/**, /api/admin/announcements/**
+
+        - id: scholarship-service
+          uri: http://localhost:8084
+          predicates:
+            # /api/owner/** moved here from auth-service: the owner portal aggregates
+            # organizations, scholarships and transactions owned by scholarship-service.
+            - Path=/api/owner/**, /api/organizations/**, /api/scholarships/**, /api/transactions/**, /api/reports/**, /api/disbursement/**, /api/admin/reports/**, /api/admin/org-governance/**, /api/admin/dashboard/**, /api/admin/organizations/**, /api/admin/scholarships/**

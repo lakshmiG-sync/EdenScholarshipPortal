@@ -1,0 +1,4 @@
+.student-dashboard-container {
+  display: flex;
+  flex-direction: column;
+}

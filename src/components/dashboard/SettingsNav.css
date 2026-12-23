@@ -1,0 +1,63 @@
+.settings-sub-sidebar {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.settings-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  transition: var(--transition);
+}
+
+.settings-nav-item:hover {
+  border-color: var(--border-purple);
+  box-shadow: var(--shadow-sm);
+}
+
+.settings-nav-item.active {
+  background: var(--bg-purple-light);
+  border-color: var(--primary-purple);
+  box-shadow: var(--shadow-sm);
+}
+
+.nav-icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background: var(--bg-purple-card);
+  color: var(--bg-dark-purple);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.settings-nav-item.active .nav-icon-circle {
+  background: var(--bg-dark-purple);
+  color: #FFFFFF;
+}
+
+.nav-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-text strong {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--bg-dark-purple);
+  line-height: 1.2;
+}
+
+.nav-text span {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}

@@ -1,0 +1,63 @@
+.role-selection-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.role-select-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border-radius: var(--radius-xl);
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-main);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.role-select-card:hover {
+  border-color: var(--primary-purple);
+  background: #FFFFFF;
+}
+
+.role-select-card.selected {
+  border-color: var(--primary-purple);
+  background: var(--bg-purple-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.role-icon-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-xs);
+}
+
+.role-text-info {
+  flex: 1;
+}
+
+.role-card-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--bg-dark-purple);
+  margin-bottom: 2px;
+}
+
+.role-card-desc {
+  font-size: 0.8rem;
+  color: var(--text-body);
+  line-height: 1.4;
+}
+
+.role-radio-input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--bg-dark-purple);
+}

@@ -1,0 +1,256 @@
+.discovery-page-wrapper {
+  background-color: var(--bg-main);
+  min-height: 100vh;
+}
+
+.discovery-header-banner {
+  background-color: var(--bg-purple-light);
+  padding: 56px 0;
+  border-bottom: 1px solid var(--border-purple);
+}
+
+.page-header-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--bg-dark-purple);
+  margin-bottom: 12px;
+}
+
+.page-header-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-body);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.category-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-purple);
+  box-shadow: var(--shadow-md);
+}
+
+.category-card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background: var(--bg-purple-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.category-card-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--bg-dark-purple);
+  margin-bottom: 8px;
+}
+
+.category-card-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* SEARCH BAR */
+.search-bar-wrapper {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto 36px auto;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 20px;
+  color: var(--text-muted);
+}
+
+.search-input {
+  width: 100%;
+  height: 54px;
+  padding: 0 20px 0 54px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--border-purple);
+  background: #FFFFFF;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.search-input:focus {
+  border-color: var(--primary-purple);
+  box-shadow: var(--shadow-purple);
+}
+
+/* SCHOLARSHIPS LIST */
+.scholarships-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.scholarship-item-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.scholarship-item-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-purple);
+}
+
+.scholarship-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.scholarship-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: var(--bg-purple-light);
+  color: var(--bg-dark-purple);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.scholarship-item-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--bg-dark-purple);
+  margin-bottom: 4px;
+}
+
+.scholarship-org {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.scholarship-amount {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--primary-purple-dark);
+  background: var(--bg-purple-light);
+  padding: 8px 18px;
+  border-radius: var(--radius-md);
+  white-space: nowrap;
+}
+
+.scholarship-details-row {
+  display: flex;
+  gap: 24px;
+  font-size: 0.88rem;
+  color: var(--text-body);
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.scholarship-eligibility {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.scholarship-card-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-apply-card {
+  background: var(--bg-dark-purple);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 10px 22px;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: var(--transition);
+}
+
+.btn-apply-card:hover {
+  background: var(--primary-purple);
+}
+
+/* UNLOCK MATCHES CTA */
+.unlock-matches-cta {
+  background: var(--bg-purple-card);
+  border-radius: var(--radius-xl);
+  padding: 48px 32px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid var(--border-purple);
+}
+
+.unlock-icon-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.unlock-cta-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--bg-dark-purple);
+  margin-bottom: 8px;
+}
+
+.unlock-cta-subtitle {
+  font-size: 1rem;
+  color: var(--text-body);
+  margin-bottom: 24px;
+  max-width: 480px;
+}
+
+.btn-unlock-cta {
+  background: var(--bg-dark-purple);
+  color: #FFFFFF;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 14px 32px;
+  border-radius: var(--radius-full);
+  transition: var(--transition);
+}
+
+.btn-unlock-cta:hover {
+  background: var(--bg-dark-purple-hover);
+  transform: translateY(-2px);
+}

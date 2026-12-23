@@ -1,0 +1,350 @@
+.portal-applications-page, .portal-app-detail-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.header-actions-group {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-export-data {
+  background: var(--bg-purple-light);
+  color: var(--bg-dark-purple);
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-manual-entry {
+  background: var(--bg-dark-purple);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 10px 22px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.comm-apps-controls-panel {
+  background: #FFFFFF;
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.tabs-search-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.filter-tabs-pills {
+  display: flex;
+  gap: 10px;
+}
+
+.app-tab-pill {
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  font-size: 0.88rem;
+  font-weight: 600;
+  background: #FFFFFF;
+  color: var(--text-body);
+  border: 1px solid var(--border-color);
+}
+
+.app-tab-pill.active {
+  background: var(--bg-dark-purple);
+  color: #FFFFFF;
+  border-color: var(--bg-dark-purple);
+}
+
+.dropdown-filters-group {
+  display: flex;
+  gap: 10px;
+}
+
+.mini-select-filter {
+  padding: 0 16px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+  background: #FFFFFF;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* DATA TABLE */
+.table-card-wrapper {
+  background: #FFFFFF;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.comm-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.comm-data-table th {
+  background: var(--bg-main);
+  color: var(--bg-dark-purple);
+  padding: 14px 20px;
+  text-align: left;
+  font-weight: 800;
+  font-size: 0.78rem;
+  letter-spacing: 0.5px;
+}
+
+.comm-data-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-dark);
+}
+
+.student-profile-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.student-thumb-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.student-profile-cell strong {
+  font-size: 0.92rem;
+  color: var(--bg-dark-purple);
+  display: block;
+}
+
+.student-profile-cell span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.table-sch-name {
+  color: var(--bg-dark-purple);
+}
+
+.score-percentage-pill {
+  font-size: 0.85rem;
+  font-weight: 800;
+  background: var(--bg-purple-light);
+  color: var(--bg-dark-purple);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+}
+
+.btn-review-app {
+  background: var(--bg-purple-light);
+  color: var(--bg-dark-purple);
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  transition: var(--transition);
+}
+
+.btn-review-app:hover {
+  background: var(--bg-dark-purple);
+  color: #FFFFFF;
+}
+
+.table-pagination-footer {
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.pagination-buttons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.page-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: #FFFFFF;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.page-btn.active {
+  background: var(--bg-dark-purple);
+  color: #FFFFFF;
+  border-color: var(--bg-dark-purple);
+}
+
+/* STUDENT REVIEW DETAIL */
+.student-review-header-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.student-header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.review-student-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border-purple);
+}
+
+.review-student-name {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--bg-dark-purple);
+}
+
+.review-meta {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.score-badge-green {
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: #E8F5E9;
+  color: #2E7D32;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  display: inline-block;
+  margin-top: 6px;
+}
+
+.student-header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-decision-approve {
+  background: #2E7D32;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-decision-reject {
+  background: #DC2626;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-decision-corrections {
+  background: #D97706;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.comm-app-detail-split {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+}
+
+.btn-download-all-docs {
+  background: var(--bg-purple-light);
+  color: var(--bg-dark-purple);
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.review-docs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review-doc-row {
+  background: var(--bg-main);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.doc-meta strong {
+  font-size: 0.88rem;
+  color: var(--bg-dark-purple);
+  display: block;
+}
+
+.doc-meta span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.btn-save-remarks-action {
+  background: var(--bg-dark-purple);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 10px 24px;
+  border-radius: var(--radius-full);
+}
+
+@media (max-width: 900px) {
+  .tabs-search-row, .student-review-header-card, .comm-app-detail-split {
+    flex-direction: column;
+    grid-template-columns: 1fr;
+  }
+}

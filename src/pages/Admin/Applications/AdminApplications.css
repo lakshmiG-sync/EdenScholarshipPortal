@@ -1,0 +1,109 @@
+.app-gov-container {
+  padding: 28px;
+  background-color: #f8fafc;
+  min-height: calc(100vh - 64px);
+  color: #1e293b;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.app-gov-header {
+  margin-bottom: 24px;
+}
+
+.header-title-block h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 6px 0 4px 0;
+}
+
+.header-title-block p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* KPI Stats Grid */
+.app-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.app-stat-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.app-stat-card.primary .stat-icon-wrapper { background: #e0e7ff; color: #4f46e5; }
+.app-stat-card.warning .stat-icon-wrapper { background: #fef3c7; color: #d97706; }
+.app-stat-card.success .stat-icon-wrapper { background: #dcfce7; color: #16a34a; }
+.app-stat-card.danger .stat-icon-wrapper { background: #fef2f2; color: #dc2626; }
+.app-stat-card.highlight .stat-icon-wrapper { background: #f3e8ff; color: #9333ea; }
+
+.app-controls-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+}
+
+.app-num-code {
+  font-family: monospace;
+  font-weight: 600;
+  background: #f1f5f9;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #334155;
+}
+
+.applicant-name {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.applicant-email {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.sch-title-cell {
+  font-weight: 500;
+  color: #1e293b;
+  max-width: 240px;
+}
+
+.org-name-cell {
+  font-size: 13px;
+  color: #475569;
+}
+
+.amount-cell {
+  font-weight: 700;
+  color: #059669;
+}
+
+.alert-rejection {
+  border-left: 4px solid #ef4444;
+  background: #fef2f2;
+}
+
+.rejection-text {
+  font-size: 13px;
+  color: #b91c1c;
+  margin: 0;
+}

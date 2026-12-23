@@ -1,0 +1,144 @@
+.faq-page-wrapper {
+  background-color: var(--bg-main);
+  min-height: 100vh;
+}
+
+.faq-header-banner {
+  background-color: var(--bg-purple-light);
+  padding: 56px 0;
+  border-bottom: 1px solid var(--border-purple);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.faq-badge-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-md);
+  background: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.faq-search-wrapper {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto 28px auto;
+  display: flex;
+  align-items: center;
+}
+
+.faq-search-icon {
+  position: absolute;
+  left: 20px;
+  color: var(--text-muted);
+}
+
+.faq-search-input {
+  width: 100%;
+  height: 52px;
+  padding: 0 20px 0 54px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--border-purple);
+  background: #FFFFFF;
+  font-size: 0.95rem;
+  outline: none;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.faq-search-input:focus {
+  border-color: var(--primary-purple);
+  box-shadow: var(--shadow-purple);
+}
+
+.faq-categories-pills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.category-pill-btn {
+  padding: 10px 24px;
+  border-radius: var(--radius-full);
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: #FFFFFF;
+  color: var(--text-body);
+  border: 1px solid var(--border-color);
+  transition: var(--transition);
+}
+
+.category-pill-btn:hover {
+  background: var(--bg-purple-light);
+  color: var(--bg-dark-purple);
+}
+
+.category-pill-btn.active {
+  background: var(--bg-dark-purple);
+  color: #FFFFFF;
+  border-color: var(--bg-dark-purple);
+  box-shadow: var(--shadow-sm);
+}
+
+.faq-accordions-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* SUPPORT BOX */
+.faq-support-box {
+  background: var(--bg-purple-card);
+  border-radius: var(--radius-xl);
+  padding: 40px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid var(--border-purple);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.support-cta-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--bg-dark-purple);
+  margin-bottom: 4px;
+}
+
+.support-cta-subtitle {
+  font-size: 0.95rem;
+  color: var(--text-body);
+}
+
+.btn-contact-support {
+  background: var(--bg-dark-purple);
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: var(--transition);
+}
+
+.btn-contact-support:hover {
+  background: var(--bg-dark-purple-hover);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .faq-support-box {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+}
